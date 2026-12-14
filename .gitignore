@@ -1,0 +1,19 @@
+# Index FAISS, cache des PDF lus et des analyses (recréés au lancement)
+index_pfe/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Journaux et outils du notebook
+*.log
+cloudflared
+
+# Secrets éventuels
+.env
+.streamlit/secrets.toml
